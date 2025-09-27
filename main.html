@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ToteBag Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Global Styles */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #007b5e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #007b5e;
+    }
+
+    /* Hero Section */
+    #hero {
+      background-color: #e0f7f1;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    #hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    #hero p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Products Section */
+    #products {
+      padding: 3rem 2rem;
+      background-color: #fafafa;
+      text-align: center;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border: 1px solid #eee;
+      padding: 1rem;
+      border-radius: 8px;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .product-card h3 {
+      margin: 1rem 0 0.5rem;
+    }
+
+    .price {
+      color: #000a08;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    button {
+      padding: 0.6rem 1rem;
+      border: none;
+      background-color: #8a5df1;
+      color: white;
+      font-weight: 500;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #c0a5f1;
+    }
+
+    /* About Section */
+    #about {
+      padding: 3rem 2rem;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    #about p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #c0a5f1;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <h1 class="logo">Bliss Ferry</h1>
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#products">View Products</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h2>Discover Your Perfect Tote</h2>
+    <p>Stylish. Sustainable. Essential.</p>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>A true bliss ferry</h2>
+    <div class="product-grid">
+      <!-- Product Cards -->
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.PXWVbuEGXkd41K2_ane5FgHaKE?pid=Api&P=0&h=180" alt="Eco Chic Tote" />
+        <h3>Eco Chic Tote</h3>
+        <p class="price">$22.00</p>
+        <button onclick="towel()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.ZiN60QtATtK0dUEklr8XIgHaJ4?pid=Api&P=0&h=180" alt="Classic Canvas Tote" />
+        <h3>Classic Canvas Tote</h3>
+        <p class="price">$25.00</p>
+        <button onclick="towel1()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.PumWr-3u8Kw7pav0TZKIdQHaJ3?pid=Api&P=0&h=180" alt="Urban Black Tote" />
+        <h3>Urban Black Tote</h3>
+        <p class="price">$28.00</p>
+        <button onclick="towel2()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.-DVtllHhPZrASyTexEg8agHaJ3?pid=Api&P=0&h=180" alt="Floral Shopper Bag" />
+        <h3>Floral Shopper Bag</h3>
+        <p class="price">$30.00</p>
+        <button onclick="towel3()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.EhOP3eWOdQAnYNA2ABVq1wHaJ4?pid=Api&P=0&h=180" alt="Striped Beach Tote" />
+        <h3>Striped Beach Tote</h3>
+        <p class="price">$24.00</p>
+        <button onclick="towel4()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.apdhFD4d8--UvUcj79O4HwHaJ3?pid=Api&P=0&h=180" alt="Denim Utility Tote" />
+        <h3>Denim Utility Tote</h3>
+        <p class="price">$26.00</p>
+        <button onclick="towel5()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.NRMtQ16ibXxOwZrIbu8e3wHaJ3?pid=Api&P=0&h=180" alt="Bold Print Tote" />
+        <h3>Bold Print Tote</h3>
+        <p class="price">$29.00</p>
+        <button onclick="towel6()">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.26Bl9AGgLbj0gmCzEw5tmwHaJ4?pid=Api&P=0&h=180" alt="Mini Everyday Tote" />
+        <h3>Mini Everyday Tote</h3>
+        <p class="price">$20.00</p>
+        <button onclick="towel7()">View Details</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to ToteBag, your go-to shop for sustainable, stylish, and handmade tote bags. Every bag is crafted with eco-friendly materials and love.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="cart">
+    <p>&copy; 2025 ToteBag. All rights reserved.</p>
+  </footer>
+
+  <script>
+
+    function towel() {
+      window.location.href="/products1"
+      
+    }
+
+     function towel1() {
+      window.location.href="/products2"
+      
+    }
+
+    
+     function towel2() {
+      window.location.href="/products3"
+      
+    }
+
+     function towel3() {
+      window.location.href="/products4"
+      
+    }
+
+     function towel4() {
+      window.location.href="/products5"
+      
+    }
+
+     function towel5() {
+      window.location.href="/products6"
+      
+    }
+
+     function towel6() {
+      window.location.href="/products7"
+      
+    }
+
+     function towel7() {
+      window.location.href="/products8"
+      
+    }
+  </script>
+</body>
+</html>
